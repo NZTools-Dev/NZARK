@@ -3,7 +3,19 @@
 **초경량·초고속 Windows 64비트 네이티브 압축 유틸리티**  
 **Ultra-Lightweight, High-Speed Native Win64 Archiver** by [NZTools](https://nztools.dev)
 
-[한국어](#한국어) | [English](#english)
+[한국어](#한국어) | [English](#english) | [Screenshots](#screenshots)
+
+---
+
+## Screenshots
+
+| Windows 11 Modern Context Menu | Translucent Floating Pack Box |
+| :---: | :---: |
+| ![NZARK Context Menu](screenshots/nzark_contextmenu.png) | ![NZARK Pack Box](screenshots/nzark_packbox.png) |
+
+| Quick View & `Space` Quick-Look Preview | Settings & Menu Customization |
+| :---: | :---: |
+| ![NZARK Quick View](screenshots/nzark_quickview.png) | ![NZARK Settings](screenshots/nzark_settings.png) |
 
 ---
 
